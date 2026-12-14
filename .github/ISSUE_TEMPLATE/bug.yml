@@ -1,24 +1,24 @@
-name: Bug / Ошибка
-description: Something works wrong / Что-то работает не так
+name: Bug
+description: Something works wrong
 labels: [bug]
 body:
   - type: input
     id: version
     attributes:
-      label: Version / Версия
-      description: Settings → bottom line / Настройки → нижняя строка
+      label: Version
+      description: Shown at the bottom of the Settings page
       placeholder: 2.0.0-alpha.5
     validations:
       required: true
   - type: textarea
     id: what
     attributes:
-      label: What happened / Что случилось
-      description: What you did, what you expected and what you saw / Что делали, что ожидали и что увидели
+      label: What happened
+      description: What you did, what you expected and what you saw
     validations:
       required: true
   - type: textarea
     id: details
     attributes:
-      label: Screenshots, logs / Скриншоты, логи
-      description: Optional. A diagnostic report can be attached here as a file / Необязательно. Диагностический отчёт можно приложить файлом
+      label: Screenshots, logs
+      description: Optional. A diagnostic report can be attached here as a file
